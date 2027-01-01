@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pcm-echo-leakage-vad-profiler"
+version = "0.1.0"
+description = "Computes 16kHz/24kHz/48kHz PCM sample RMS energy, zero-crossing rates, residual acoustic echo leakage ratios, and VAD hangover state transitions in pure Python"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+pcm-echo-leakage-vad-profiler = "pcm_echo_leakage_vad_profiler.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pcm_echo_leakage_vad_profiler*"]
